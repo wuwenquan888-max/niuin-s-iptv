@@ -32899,7 +32899,7 @@ https://stream1.freetv.fun/241ec6a4a83c2813417d8700c33576826aff7a1ea79292fc6544e
 https://stream1.freetv.fun/b19c089b2bc1156a2753c658f41eb154d6f4b33a424fb529cc75b56c4fc3b3be.m3u8
 #EXTINF:-1 tvg-id="457257" tvg-name="DAZN 2(TW)" tvg-logo="https://epg.pw/media/images/channel/2024/04/24/large/20240424025006167243_40.png" group-title="運動",[HD]zona dazn
 https://stream1.freetv.fun/190e7fff9b75af3ed7500f3ad3ee443af56a1240700d081e84ba159cd5f2eeca.m3u8
-#EXTINF:-1 tvg-id="457257" tvg-name="DAZN 2(TW)" tvg-logo="https://epg.pw/media/images/channel/2024/04/24/large/20240424025006167243_40.png" group-title="運動",[HD]dazn 3 spain
+#EXTINF:-1 tvg-id="457257" tvg-name="DAZN 2(TW)" tvg-logo="https://epg.pw/media/images/channel/2024/04/24/large/20240424025006167243_40.png" group-title="運動",[BD]dazn 3 spain
 https://stream1.freetv.fun/ad0990f3748261fdcd7ad45c648683e7031ae187c71d353501207e354ed46e8e.m3u8
 #EXTINF:-1 tvg-name="DISCOVERY HD WORLD" tvg-logo="https://epg.pw/media/images/channel/2024/03/13/large/20240313164101367758_71.png" group-title="知識",[BD]discovery world
 https://stream1.freetv.fun/4471ee31ca03f85b567d2355a3e4f59e5a8d2cff4cc32d99c8ba6a3c1efb4eef.m3u8
@@ -32913,8 +32913,6 @@ https://stream1.freetv.fun/1a8af234f3f251464bf680633e348eb6d051897aa1bede24cd854
 https://stream1.freetv.fun/5f56fd510fa5a452dee263ca849faea760869a16bb26588a171ff364f1854384.m3u8
 #EXTINF:-1 tvg-name="Food Network(TW)" tvg-logo="https://epg.pw/media/images/channel/2022/08/27/large/20220827225917116348_71.png" group-title="其它",[BD]food network
 https://stream1.freetv.fun/5889e7999bbd5762c39dcf896c8fb7ec08b5892e0d5db3c75a85151d0154e925.m3u8
-#EXTINF:-1 tvg-name="Food Network(TW)" tvg-logo="https://epg.pw/media/images/channel/2022/08/27/large/20220827225917116348_71.png" group-title="其它",[BD]food network
-https://stream1.freetv.fun/2e87d0f78801610ae714a59666e6948e708429add85be76e1c3129a2d44f51db.m3u8
 #EXTINF:-1 tvg-name="Food Network(TW)" tvg-logo="https://epg.pw/media/images/channel/2022/08/27/large/20220827225917116348_71.png" group-title="其它",[HD]food network emea[geo-blocked]
 https://stream1.freetv.fun/f59f69f6f12ab59235ee95078c454a95f600c9727e9680a0ec1a2c7177aaea58.m3u8
 #EXTINF:-1 tvg-name="Food Network(TW)" tvg-logo="https://epg.pw/media/images/channel/2022/08/27/large/20220827225917116348_71.png" group-title="其它",[BD]food network
