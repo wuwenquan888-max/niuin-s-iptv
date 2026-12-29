@@ -87,7 +87,6 @@ CCTV17,http://74.91.26.218:82/live/cctv17hd.m3u8,重复URL
 CCTV4K,http://198.204.240.250:82/live/cctv4k.m3u8,重复URL
 CCTV4K,http://192.151.150.154/live/cctv8k.m3u8,重复URL
 CETV1,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8,重复URL
-CETV3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub,重复URL
 四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,重复URL
 四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,重复URL
 宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,重复URL
@@ -118,7 +117,6 @@ CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8,重复URL
 电影_丧尸片,http://live.metshop.top/huya/21059578?cdn=alicdn,重复URL
 电影_动作电影,http://live.metshop.top/huya/11602077?cdn=alicdn,重复URL
 电影_战争片,http://live.metshop.top/huya/21059574?cdn=alicdn,重复URL
-电影_搞笑喜剧,http://live.metshop.top/huya/11342423?cdn=alicdn,重复URL
 电影_谍战,http://live.metshop.top/huya/21059585?cdn=alicdn,重复URL
 电影_谍战片,http://live.metshop.top/huya/21059587?cdn=alicdn,重复URL
 电影_贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn,重复URL
@@ -152,7 +150,7 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 梨园,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549,重复URL
 动漫秀场,http://dassby.qqff.top:99/live/动漫秀场/index.m3u8,重复URL
 动漫秀场,http://39.77.160.41:4002/rtp/239.253.254.115:8000,重复URL
-动漫秀场,http://180.154.73.187:58888/rtp/233.18.204.46:5140,重复URL
+动漫秀场,http://27.223.9.202:4001/rtp/239.253.254.115:8000,重复URL
 动漫秀场,http://60.2.190.206:4000/udp/239.253.93.225:6403,重复URL
 哈哈炫动,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225657/index.m3u8,重复URL
 哈哈炫动,http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub,重复URL
@@ -178,6 +176,7 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8,重复URL
 嘉兴新闻综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8,重复URL
 嘉兴新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8,重复URL
+嘉兴新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8,重复URL
 嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8,重复URL
 开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8,重复URL
 浙江休闲台,http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8,重复URL
@@ -280,7 +279,6 @@ VOA美国之音,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlis
 福州生活,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8,重复URL
 福州生活,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8,重复URL
 福州综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8,重复URL
-福建海峡卫视,https://168.sryze.cc/163189/hxws,重复URL
 嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8,重复URL
 天祝综合,https://play.kankanlive.com/live/1656487214793905.m3u8,重复URL
 张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8,重复URL
