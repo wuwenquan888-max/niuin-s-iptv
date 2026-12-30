@@ -465,7 +465,7 @@ http://150.138.8.143/00/SNM/CHANNEL00000667/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL10000667/index.m3u8
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="🎬 特色频道" resolution="1920x1080",游戏风云
 http://150.138.8.143/00/SNM/CHANNEL00002024/index.m3u8
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="🎬 特色频道" resolution="1920x1080",生活时尚
+#EXTINF:-1 tvg-id="智力体育" tvg-name="智力体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/智力体育.png" group-title="🎬 特色频道" resolution="1920x1080",智力体育
 http://150.138.8.143/00/SNM/CHANNEL00002019/index.m3u8
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动漫秀场.png" group-title="🎬 特色频道" resolution="1920x1080",动漫秀场
 http://150.138.8.143/00/SNM/CHANNEL00002000/index.m3u8
@@ -1061,7 +1061,7 @@ http://192.168.50.18:20231/rtp/239.21.2.129:5002?fcc=150.138.8.132:8027
 http://192.168.50.18:20231/rtp/239.21.2.159:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/游戏风云.png" group-title="🎬 特色频道",游戏风云
 http://192.168.50.18:20231/rtp/239.21.2.107:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/生活时尚.png" group-title="🎬 特色频道",生活时尚
+#EXTINF:-1 tvg-id="智力体育" tvg-name="智力体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/智力体育.png" group-title="🎬 特色频道",智力体育
 http://192.168.50.18:20231/rtp/239.21.2.103:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/动漫秀场.png" group-title="🎬 特色频道",动漫秀场
 http://192.168.50.18:20231/rtp/239.21.2.92:5002?fcc=150.138.8.132:8027
